@@ -599,11 +599,11 @@ Figure&nbsp;1. Standardised OLS slopes with 95% confidence intervals, computed i
 <h2 data-anchor-id="the-institutional-reinforcement-cycle">The Institutional Reinforcement Cycle</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../assets/img/irc-cycle.jpg" class="img-fluid figure-img" alt="Diagram of the Institutional Reinforcement Cycle: institutional collaboration, policy and regulatory alignment, transparency and accountability, and effectiveness of blended finance in a loop, with climate shocks acting on the cycle and overall climate finance effectiveness as the outcome."></p>
-<figcaption>The Institutional Reinforcement Cycle of multilateral climate finance. Source: Author.</figcaption>
+<p><img src="../assets/img/irc-cycle.svg" class="img-fluid figure-img" alt="Causal loop diagram. Institutional collaboration, policy and regulatory alignment, transparency and accountability, and blended finance effectiveness form a reinforcing loop (R1). Their joint effect raises climate finance effectiveness, which institutional depreciation lowers through a balancing loop (B1). Climate shocks enter from outside."></p>
+<figcaption>The Institutional Reinforcement Cycle as a causal loop diagram. R1 is the reinforcing loop and B1 the balancing loop. The thick arrow marks a relationship that participants reported, and thin arrows mark relationships proposed on theoretical grounds. None has been tested empirically. Source: Author.</figcaption>
 </figure>
 </div>
-<p>The cycle treats climate finance effectiveness as the product of its four determinants rather than their sum. Following the theory of complementary inputs, if any one determinant approaches zero, the reinforcing effect of the whole cycle collapses and additional capital cannot make up the difference. Following the literature on increasing returns, effectiveness carries over from one period to the next, so well-coordinated systems tend to improve while poorly coordinated ones stay locked in. Effectiveness evolves as</p>
+<p>The cycle treats climate finance effectiveness as the product of its four determinants rather than their sum. Following the theory of complementary inputs, if any one determinant approaches zero, the reinforcing effect of the whole cycle collapses and additional capital cannot make up the difference. Following the literature on increasing returns, effectiveness carries over from one period to the next, so early conditions can persist. Effectiveness evolves as</p>
 <p><span class="math display">
 E_{t+1} = (1-\delta)\,E_t + \gamma\,\left(I_t \cdot P_t \cdot B_t \cdot T_t\right)^{\theta}
 </span></p>
@@ -731,8 +731,8 @@ Figure&nbsp;2. Three illustrative paths simulated in R with δ = 0.15, γ = 0.5 
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../assets/img/irc-gate.jpg" class="figure-narrow img-fluid figure-img" alt="Diagram of the Institutional Reinforcement Cycle drawn as a multiplicative gate with memory, in which the four determinants pass through a single product gate and effectiveness carries over between periods."></p>
-<figcaption>The Institutional Reinforcement Cycle as a multiplicative gate with memory. Source: Author.</figcaption>
+<p><img src="../assets/img/irc-gate.svg" class="img-fluid figure-img" alt="Block diagram. The four determinants enter a multiplicative gate whose output is zero if any input is zero. The result is scaled by gamma and added to a climate shock and to the share of last period’s effectiveness that survives depreciation, which gives effectiveness in the next period."></p>
+<figcaption>The Institutional Reinforcement Cycle as a multiplicative gate with memory. The four determinants are multiplied and raised to the power θ, scaled by γ, and added to the share 1−δ of effectiveness that survives from the previous period. The dashed input is an additive climate shock. The parameters have not been estimated. Source: Author.</figcaption>
 </figure>
 </div>
 </section>
